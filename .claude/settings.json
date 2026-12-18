@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "last30days-skill": {
+      "source": { "source": "github", "repo": "mvanhorn/last30days-skill" }
+    },
+    "instagram-agent-skill": {
+      "source": { "source": "github", "repo": "Jakeschincariol/instagram-agent-skill" }
+    }
+  },
+  "enabledPlugins": {
+    "last30days@last30days-skill": true,
+    "instagram-agent@instagram-agent-skill": true
+  }
+}
