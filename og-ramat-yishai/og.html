@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@700;800;900&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{
+    font-family:"Heebo",sans-serif;color:#fff;position:relative;
+    background:
+      radial-gradient(circle at 8% 110%, rgba(255,106,31,.55) 0, rgba(255,106,31,0) 38%),
+      radial-gradient(circle at 105% -10%, rgba(139,77,255,.75) 0, rgba(139,77,255,0) 45%),
+      linear-gradient(135deg,#26104F 0%,#3A1680 55%,#5B1FD1 100%);
+  }
+  .ring{position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.08)}
+  .r1{width:520px;height:520px;left:-170px;top:-190px}
+  .r2{width:340px;height:340px;left:-80px;top:-100px;border-color:rgba(255,154,61,.22)}
+  .dot{position:absolute;left:70px;bottom:70px;width:120px;height:120px;border-radius:50%;
+       background:radial-gradient(circle,#FF9A3D,#FF6A1F);box-shadow:0 0 80px rgba(255,106,31,.6)}
+  .wrap{position:absolute;inset:0;padding:52px 64px 48px 64px;display:flex;flex-direction:column}
+  .top{display:flex;justify-content:space-between;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.12);
+          border:1px solid rgba(255,255,255,.22);padding:10px 22px;border-radius:999px;
+          font-weight:700;font-size:24px;letter-spacing:.2px}
+  .kicker i{width:12px;height:12px;border-radius:50%;background:#FF6A1F;display:block;box-shadow:0 0 12px #FF6A1F}
+  .brand{font-family:"Rubik";font-weight:800;font-size:22px;color:#CDBBF5;letter-spacing:.5px;direction:ltr}
+  .brand b{color:#FF9A3D}
+  h1{font-family:"Secular One","Rubik";font-weight:400;font-size:76px;line-height:1.06;margin-top:34px;letter-spacing:-.5px}
+  h1 .o{color:#FF8A3D}
+  .sub{font-size:30px;font-weight:500;color:#E6DAFF;margin-top:18px}
+  .sub b{color:#fff;font-weight:700}
+  .chips{display:flex;gap:14px;margin-top:auto;flex-wrap:wrap}
+  .chip{background:#fff;color:#26104F;font-weight:700;font-size:26px;padding:12px 24px;border-radius:16px;
+        display:flex;align-items:center;gap:10px;box-shadow:0 8px 24px rgba(10,0,40,.25)}
+  .chip .n{font-family:"Rubik";font-weight:900;color:#5B1FD1}
+  .chip.hot{background:linear-gradient(135deg,#FF6A1F,#FF9A3D);color:#fff}
+  .chip.hot .n{color:#fff}
+  .foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;font-size:22px;color:#CDBBF5}
+  .foot b{color:#fff}
+</style>
+</head>
+<body>
+  <div class="ring r1"></div><div class="ring r2"></div><div class="dot"></div>
+  <div class="wrap">
+    <div class="top">
+      <span class="kicker"><i></i>קורס Claude Code פרונטלי לבעלי עסקים</span>
+      <span class="brand">LeadShift <b>AI</b></span>
+    </div>
+    <h1>תפסיקו לעבוד בשביל העסק.<br><span class="o">תנו לו לעבוד בשבילכם.</span></h1>
+    <p class="sub">בונים מערכת AI שמריצה שיווק, לידים ולקוחות · <b>בלי לדעת קוד</b></p>
+    <div class="chips">
+      <span class="chip">📍 Open Valley, רמת ישי</span>
+      <span class="chip hot">פתיחה <span class="n">29.12</span></span>
+      <span class="chip"><span class="n">4</span> מפגשים + <span class="n">3</span> זומים</span>
+    </div>
+    <div class="foot">
+      <span>עם <b>הילה נאור</b> · מייסדת LeadShift AI</span>
+      <span>מספר המקומות מוגבל מאוד</span>
+    </div>
+  </div>
+</body>
+</html>
